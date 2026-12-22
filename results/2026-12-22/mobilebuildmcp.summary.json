@@ -1,0 +1,43 @@
+{
+  "id": "mobilebuildmcp",
+  "status": "ok",
+  "toolCount": 24,
+  "charsToolsArrayJson": 111357,
+  "tokensEstimate_charsDiv4": 27839,
+  "sha256": "b6941ba5f4343beb67009b1a60194863c993b2b99626fb779268f1e71a3b7089",
+  "toolNames": [
+    "session_show_defaults",
+    "session_use_defaults_profile",
+    "session_set_defaults",
+    "session_clear_defaults",
+    "list_sims",
+    "boot_sim",
+    "open_sim",
+    "build_sim",
+    "build_run_sim",
+    "test_sim",
+    "get_sim_app_path",
+    "install_app_sim",
+    "launch_app_sim",
+    "stop_app_sim",
+    "record_sim_video",
+    "clean",
+    "discover_projs",
+    "list_schemes",
+    "show_build_settings",
+    "get_app_bundle_id",
+    "screenshot",
+    "snapshot_ui",
+    "get_coverage_report",
+    "get_file_coverage"
+  ],
+  "measuredAt": "2026-12-22T13:13:06.030Z",
+  "version": "2.7.1",
+  "command": "npx -y mobilebuildmcp@2.7.1 mcp",
+  "serverInfo": {
+    "name": "mobilebuildmcp",
+    "version": "2.7.1"
+  },
+  "protocolVersion": "2025-06-18",
+  "elapsedMs": 3295
+}

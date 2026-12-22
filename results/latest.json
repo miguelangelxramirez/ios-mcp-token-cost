@@ -1,0 +1,82 @@
+{
+  "servers": {
+    "ios-simulator-mcp": {
+      "name": "ios-simulator-mcp",
+      "version": "2.2.1",
+      "serverInfo": "2.2.1",
+      "toolCount": 17,
+      "charsToolsArrayJson": 11999,
+      "tokensEstimate_charsDiv4": 3000,
+      "sha256": "fbee307cedc597abf7feaea2ce57125ec6d9208c1e7e647aa00782c4c1688724",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/ios-simulator-mcp.summary.json"
+    },
+    "mobile-mcp": {
+      "name": "mobile-mcp",
+      "version": "1.0.23",
+      "serverInfo": "1.0.23",
+      "toolCount": 37,
+      "charsToolsArrayJson": 35436,
+      "tokensEstimate_charsDiv4": 8859,
+      "sha256": "93d1feabb377861f89fd1c08c61807496bfd023bd32e5ed04d1984c24b058390",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/mobile-mcp.summary.json"
+    },
+    "mobilebuildmcp": {
+      "name": "MobileBuildMCP",
+      "version": "2.7.1",
+      "serverInfo": "2.7.1",
+      "toolCount": 24,
+      "charsToolsArrayJson": 111357,
+      "tokensEstimate_charsDiv4": 27839,
+      "sha256": "b6941ba5f4343beb67009b1a60194863c993b2b99626fb779268f1e71a3b7089",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/mobilebuildmcp.summary.json"
+    },
+    "argent": {
+      "name": "Argent",
+      "version": "0.39.0",
+      "serverInfo": "0.39.0",
+      "toolCount": 90,
+      "charsToolsArrayJson": 145785,
+      "tokensEstimate_charsDiv4": 36446,
+      "sha256": "34d5d0e142e7be72c40e424f24d97c8ee2302e7fa1f6ea4eb58893a56692a94b",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/argent.summary.json"
+    },
+    "agent-device": {
+      "name": "agent-device",
+      "version": "0.22.9",
+      "serverInfo": "0.22.9",
+      "toolCount": 65,
+      "charsToolsArrayJson": 132114,
+      "tokensEstimate_charsDiv4": 33029,
+      "sha256": "9b3e939c4c601e30c7c67e2c380693ff7593e96d86b2c87047464f8423ac9b4b",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/agent-device.summary.json"
+    },
+    "maestro": {
+      "name": "Maestro MCP",
+      "version": "2.11.0",
+      "serverInfo": "1.0.0",
+      "toolCount": 10,
+      "charsToolsArrayJson": 9957,
+      "tokensEstimate_charsDiv4": 2489,
+      "sha256": "1ac69056d0266a516f90bd9564b85078a0a8a07aa347cb75a69ca7bca0d4b19f",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/maestro.summary.json"
+    },
+    "quare": {
+      "name": "QUARE",
+      "version": "1.0.8 (build 202612221712)",
+      "serverInfo": "1.0.8",
+      "toolCount": 22,
+      "charsToolsArrayJson": 31011,
+      "tokensEstimate_charsDiv4": 7753,
+      "sha256": "3c6c57d37451877db230b1ecea3713d4ff7715baccf77ad3840aaefc913b2d47",
+      "measuredOn": "2026-12-22",
+      "file": "results/2026-12-22/quare.summary.json"
+    }
+  },
+  "updatedAt": "2026-12-22T17:28:58.283Z"
+}

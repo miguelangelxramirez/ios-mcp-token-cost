@@ -1,0 +1,41 @@
+{
+  "id": "quare",
+  "status": "ok",
+  "toolCount": 22,
+  "charsToolsArrayJson": 31011,
+  "tokensEstimate_charsDiv4": 7753,
+  "sha256": "3c6c57d37451877db230b1ecea3713d4ff7715baccf77ad3840aaefc913b2d47",
+  "toolNames": [
+    "quare_inbox_pending",
+    "quare_inbox_next",
+    "quare_inbox_show",
+    "quare_inbox_resolve",
+    "quare_inbox_sync",
+    "quare_inbox_progress",
+    "quare_doctor",
+    "quare_status",
+    "quare_app_add",
+    "quare_settings",
+    "quare_review_preview",
+    "quare_review_decide",
+    "quare_archive",
+    "quare_send_control",
+    "quare_app_manage",
+    "quare_history",
+    "quare_agent",
+    "quare_conversations",
+    "quare_storage",
+    "quare_devices",
+    "quare_device_select",
+    "quare_install"
+  ],
+  "measuredAt": "2026-12-22T17:28:56.763Z",
+  "version": "1.0.8 (build 202612221712)",
+  "command": "/Applications/QUARE.app/Contents/Helpers/quare mcp",
+  "serverInfo": {
+    "name": "quare",
+    "version": "1.0.8"
+  },
+  "protocolVersion": "2025-06-18",
+  "elapsedMs": 70
+}

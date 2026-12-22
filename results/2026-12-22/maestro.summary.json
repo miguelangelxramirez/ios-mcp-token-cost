@@ -1,0 +1,29 @@
+{
+  "id": "maestro",
+  "status": "ok",
+  "toolCount": 10,
+  "charsToolsArrayJson": 9957,
+  "tokensEstimate_charsDiv4": 2489,
+  "sha256": "1ac69056d0266a516f90bd9564b85078a0a8a07aa347cb75a69ca7bca0d4b19f",
+  "toolNames": [
+    "list_devices",
+    "take_screenshot",
+    "run",
+    "inspect_screen",
+    "cheat_sheet",
+    "open_maestro_viewer",
+    "list_cloud_devices",
+    "run_on_cloud",
+    "get_cloud_run_status",
+    "describe_cloud_run"
+  ],
+  "measuredAt": "2026-12-22T13:13:23.480Z",
+  "version": "2.11.0",
+  "command": "maestro mcp",
+  "serverInfo": {
+    "name": "maestro",
+    "version": "1.0.0"
+  },
+  "protocolVersion": "2025-06-18",
+  "elapsedMs": 16347
+}

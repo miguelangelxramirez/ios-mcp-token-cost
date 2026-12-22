@@ -1,0 +1,23 @@
+{
+  "_comment": "Servers measured by measure.mjs. npm versions are pinned: change them here and measure again. enabled:false = not started.",
+  "servers": [
+    { "id": "ios-simulator-mcp", "name": "ios-simulator-mcp", "version": "2.2.1",
+      "command": "npx", "args": ["-y", "ios-simulator-mcp@2.2.1"], "npm": "ios-simulator-mcp" },
+    { "id": "mobile-mcp", "name": "mobile-mcp", "version": "1.0.23",
+      "command": "npx", "args": ["-y", "@mobilenext/mobile-mcp@1.0.23"], "npm": "@mobilenext/mobile-mcp" },
+    { "id": "mobilebuildmcp", "name": "MobileBuildMCP", "version": "2.7.1",
+      "command": "npx", "args": ["-y", "mobilebuildmcp@2.7.1", "mcp"], "npm": "mobilebuildmcp" },
+    { "id": "argent", "name": "Argent", "version": "0.39.0",
+      "command": "npx", "args": ["-y", "@swmansion/argent@0.39.0", "mcp"], "npm": "@swmansion/argent" },
+    { "id": "agent-device", "name": "agent-device", "version": "0.22.9",
+      "command": "npx", "args": ["-y", "agent-device@0.22.9", "mcp"], "npm": "agent-device" },
+    { "id": "maestro", "name": "Maestro MCP", "versionCommand": ["maestro", "--version"],
+      "command": "maestro", "args": ["mcp"], "npm": null,
+      "note": "Local Maestro binary. Its serverInfo.version says 1.0.0 whatever the binary version is." },
+    { "id": "quare", "name": "QUARE", "versionFrom": "app",
+      "appPath": "/Applications/QUARE.app",
+      "command": "/Applications/QUARE.app/Contents/Helpers/quare", "args": ["mcp"], "npm": null,
+      "maintainer": "made by the maintainers of this repo; annotations and app installs, no UI automation",
+      "note": "Server included in the QUARE app. The version is the one of the app." }
+  ]
+}

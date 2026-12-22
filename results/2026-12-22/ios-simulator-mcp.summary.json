@@ -1,0 +1,36 @@
+{
+  "id": "ios-simulator-mcp",
+  "status": "ok",
+  "toolCount": 17,
+  "charsToolsArrayJson": 11999,
+  "tokensEstimate_charsDiv4": 3000,
+  "sha256": "fbee307cedc597abf7feaea2ce57125ec6d9208c1e7e647aa00782c4c1688724",
+  "toolNames": [
+    "get_booted_sim_id",
+    "open_simulator",
+    "ui_describe_all",
+    "ui_tap",
+    "ui_type",
+    "ui_swipe",
+    "ui_describe_point",
+    "ui_find_element",
+    "ui_view",
+    "screenshot",
+    "record_video",
+    "stop_recording",
+    "install_app",
+    "launch_app",
+    "terminate_app",
+    "open_url",
+    "list_apps"
+  ],
+  "measuredAt": "2026-12-22T13:12:58.117Z",
+  "version": "2.2.1",
+  "command": "npx -y ios-simulator-mcp@2.2.1",
+  "serverInfo": {
+    "name": "ios-simulator",
+    "version": "2.2.1"
+  },
+  "protocolVersion": "2025-06-18",
+  "elapsedMs": 1840
+}
